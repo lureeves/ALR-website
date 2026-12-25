@@ -1,0 +1,54 @@
+{
+  "projects": [
+    {
+      "id": "commercial-pole-lighting-blue-ridge",
+      "title": "Commercial Exterior LED Pole Lighting",
+      "type": "final",
+      "category": "Outdoor & Commercial Lighting",
+      "location": "North Georgia",
+      "date": "2026-10",
+      "description": "High-efficiency LED area light fixtures mounted on heavy timber poles to deliver crisp, uniform dusk-to-dawn visibility along a commercial gravel drive and lot.",
+      "image": "assets/images/projects/commercial-pole-lighting.jpg",
+      "featured": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "sample-panel-upgrade",
+      "title": "200A Service Panel Upgrade",
+      "type": "before-after",
+      "category": "Panels & Service",
+      "location": "Fannin County, GA",
+      "date": "2026-09",
+      "description": "Sample before-and-after slot: replacing an aging breaker box with a neatly labeled 200-amp panel, new grounding electrode system, and surge protection.",
+      "beforeImage": "assets/images/projects/placeholder-panel-before.svg",
+      "afterImage": "assets/images/projects/placeholder-panel-after.svg",
+      "featured": false,
+      "isPlaceholder": true
+    },
+    {
+      "id": "sample-warehouse-retrofit",
+      "title": "Commercial LED Bay Retrofit",
+      "type": "before-after",
+      "category": "Lighting Retrofits",
+      "location": "Gilmer County, GA",
+      "date": "2026-08",
+      "description": "Sample before-and-after slot: upgrading high-wattage legacy fixtures to bright, low-maintenance LED high-bay lighting with improved uniformity and lower utility costs.",
+      "beforeImage": "assets/images/projects/placeholder-lighting-before.svg",
+      "afterImage": "assets/images/projects/placeholder-lighting-after.svg",
+      "featured": false,
+      "isPlaceholder": true
+    },
+    {
+      "id": "sample-custom-lighting",
+      "title": "Custom Architectural & Mountain Home Lighting",
+      "type": "final",
+      "category": "Residential Design",
+      "location": "Blue Ridge, GA",
+      "date": "2026-07",
+      "description": "Sample final-product slot: layered recessed, pendant, and dimming controls tailored for warm mountain-home interiors and entertaining spaces.",
+      "image": "assets/images/projects/placeholder-interior-final.svg",
+      "featured": false,
+      "isPlaceholder": true
+    }
+  ]
+}

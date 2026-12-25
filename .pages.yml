@@ -1,0 +1,76 @@
+# Pages CMS Configuration for Advanced Lighting Resource
+# Provides a clean, separate dashboard (https://app.pagescms.org) with GitHub OAuth login.
+# No login button appears anywhere on the public website.
+
+media:
+  input: assets/images/projects
+  output: assets/images/projects
+  extensions: [jpg, jpeg, png, webp, svg]
+
+content:
+  - name: projects
+    label: Project Gallery
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title} ({fields.type})"
+        fields:
+          - name: id
+            label: Project ID (lowercase, hyphens only)
+            type: string
+            required: true
+            description: "Example: blue-ridge-panel-upgrade"
+          - name: title
+            label: Project Title
+            type: string
+            required: true
+          - name: type
+            label: Display Type
+            type: select
+            required: true
+            default: final
+            options:
+              values:
+                - name: final
+                  label: Final Product (1 Photo)
+                - name: before-after
+                  label: Before & After (Side-by-Side, 2 Photos)
+          - name: category
+            label: Category
+            type: string
+            description: "e.g., Outdoor & Commercial Lighting, Panels & Service, Residential Design"
+          - name: location
+            label: Location
+            type: string
+            default: "North Georgia"
+          - name: date
+            label: Completion Month (YYYY-MM)
+            type: string
+          - name: description
+            label: Description
+            type: text
+            required: true
+          - name: image
+            label: Final Product Photo (use for 1-photo projects)
+            type: image
+          - name: beforeImage
+            label: Before Photo (use for Before & After projects)
+            type: image
+          - name: afterImage
+            label: After Photo (use for Before & After projects)
+            type: image
+          - name: featured
+            label: Highlight as Featured Project
+            type: boolean
+            default: false
+          - name: isPlaceholder
+            label: Show "Placeholder" Badge
+            type: boolean
+            default: false

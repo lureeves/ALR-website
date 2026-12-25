@@ -1,0 +1,13 @@
+{
+  "name": "advanced-lighting-resource-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for Advanced Lighting Resource (North Georgia) with Pages CMS and automatic WebP image optimization.",
+  "scripts": {
+    "optimize-images": "node scripts/optimize-images.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
