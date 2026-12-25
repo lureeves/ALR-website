@@ -762,6 +762,60 @@ button:focus-visible {
   color: var(--text-muted);
 }
 
+/* ---------- Generac Certified Installer Banner ---------- */
+.generac-banner {
+  margin-top: 28px;
+  background: linear-gradient(135deg, #211c1a 0%, #2f2522 100%);
+  border: 1px solid rgba(242, 101, 34, 0.45);
+  border-left: 6px solid #f26522;
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 32px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  color: var(--text-light);
+}
+
+.generac-banner-badge img {
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.generac-banner-copy h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  margin: 0 0 8px;
+  color: #ffffff;
+}
+
+.generac-banner-copy p {
+  margin: 0 0 16px;
+  font-size: 0.96rem;
+  color: #e4ddd9;
+  max-width: 680px;
+}
+
+.generac-banner-copy strong {
+  color: #ff9a66;
+}
+
+@media (max-width: 760px) {
+  .generac-banner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 24px 20px;
+    gap: 20px;
+  }
+
+  .generac-banner-badge img {
+    margin-inline: auto;
+  }
+}
+
 /* ---------- About & License ---------- */
 .about-grid {
   display: grid;

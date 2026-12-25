@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110" role="img" aria-label="Generac Certified Installer">
+  <rect x="4" y="4" width="352" height="102" rx="14" fill="#1C1917" stroke="#F26522" stroke-width="3"/>
+  <rect x="4" y="4" width="12" height="102" rx="0" fill="#F26522"/>
+  <text x="192" y="57" text-anchor="middle" fill="#F26522" font-family="Arial Black, Impact, system-ui, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5">GENERAC</text>
+  <line x1="68" y1="68" x2="316" y2="68" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <text x="192" y="90" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.6">CERTIFIED INSTALLER</text>
+</svg>
