@@ -3,7 +3,7 @@
 Static website for **Advanced Lighting Resource** (Blue Ridge / Fannin County, North Georgia), built for free hosting on **GitHub Pages** at `https://advancedlightingresource.com/` with:
 
 - **Mobile-first design** themed directly from the ALR logo (deep maroon, seafoam teal, and electric yellow)
-- **Active GA license display** (`EN218303` — Electrical Contractor – Non Restricted, Russell James Reeves)
+- **Active GA license display** (`EN218303` — Electrical Contractor – Non Restricted, Russell Reeves)
 - **Project gallery** supporting both **Final Product (1 photo)** and **Before & After (side-by-side 2 photos)** entries with descriptions and a click-to-enlarge lightbox
 - **No login button** anywhere on the public site
 - **Git-based CMS with GitHub OAuth** via [Pages CMS](https://app.pagescms.org) (configured in `.pages.yml`)
