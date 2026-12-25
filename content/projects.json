@@ -37,6 +37,30 @@
       "isPlaceholder": false
     },
     {
+      "id": "covered-deck-outdoor-lighting",
+      "title": "Covered Deck & Outdoor Living Lighting",
+      "type": "final",
+      "category": "Residential Design",
+      "location": "North Georgia",
+      "date": "2026-10",
+      "description": "Exterior lighting and power installation for a covered grilling deck and outdoor living space, providing bright, even visibility after dark.",
+      "image": "assets/images/projects/project-img-6945.jpg",
+      "featured": false,
+      "isPlaceholder": false
+    },
+    {
+      "id": "entry-gate-arch-lighting",
+      "title": "Entryway Gate & Timber Arch Lighting",
+      "type": "final",
+      "category": "Outdoor & Residential Lighting",
+      "location": "North Georgia",
+      "date": "2026-10",
+      "description": "Hanging lantern fixtures and low-voltage accent lighting installed on a custom stone-and-timber driveway entrance gate.",
+      "image": "assets/images/projects/project-img-3449.jpg",
+      "featured": false,
+      "isPlaceholder": false
+    },
+    {
       "id": "sample-panel-upgrade",
       "title": "200A Service Panel Upgrade",
       "type": "before-after",
