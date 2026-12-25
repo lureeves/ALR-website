@@ -13,6 +13,30 @@
       "isPlaceholder": false
     },
     {
+      "id": "commercial-pole-lighting-hillside",
+      "title": "Timber-Pole LED Area Lighting — Terraced Hillside",
+      "type": "final",
+      "category": "Outdoor & Commercial Lighting",
+      "location": "North Georgia",
+      "date": "2026-10",
+      "description": "Companion view of the LED timber-pole installation illuminating the terraced rock wall and landscaped slope at dusk.",
+      "image": "assets/images/projects/commercial-pole-lighting-3.jpg",
+      "featured": false,
+      "isPlaceholder": false
+    },
+    {
+      "id": "commercial-pole-lighting-driveway",
+      "title": "Exterior LED Lighting — Driveway & Landscape View",
+      "type": "final",
+      "category": "Outdoor & Commercial Lighting",
+      "location": "North Georgia",
+      "date": "2026-10",
+      "description": "Completed nighttime view showing even, glare-free illumination across the paved driveway and surrounding rock beds.",
+      "image": "assets/images/projects/commercial-pole-lighting-5.jpg",
+      "featured": false,
+      "isPlaceholder": false
+    },
+    {
       "id": "sample-panel-upgrade",
       "title": "200A Service Panel Upgrade",
       "type": "before-after",
