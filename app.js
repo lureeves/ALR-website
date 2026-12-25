@@ -229,7 +229,7 @@ async function loadGallery() {
     }
   } catch (err) {
     if (grid) {
-      grid.innerHTML = `<div class="empty-state">Unable to load project gallery right now. Please refresh or call (949) 697-2100.</div>`;
+      grid.innerHTML = `<div class="empty-state">Unable to load project gallery right now. Please refresh or call (762) 204-4823.</div>`;
     }
     console.error("Gallery load error:", err);
   }
